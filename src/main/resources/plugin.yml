@@ -1,0 +1,13 @@
+name: RompiTactical
+version: '1.2'
+author: Yoka
+description: Rompi tactical 3D by Yoka
+main: yoka.vest.VestPlugin
+api-version: '1.20'
+commands:
+  rompi:
+    usage: /rompi <iron|gold|diamond|netherite> [pemain]
+    permission: rompitactical.give
+permissions:
+  rompitactical.give:
+    default: op
